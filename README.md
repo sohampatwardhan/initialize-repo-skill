@@ -26,8 +26,17 @@ This repository is set up with its own skill.
 
 ### skills CLI
 
+Install with the [`skills` CLI](https://github.com/vercel-labs/skills) (Node.js 22.20 or later). It records the source, so `npx skills update` keeps the skill current:
+
 ```bash
-npx skills add sohampatwardhan/initialize-repo-skill
+# every agent you have installed
+npx skills add sohampatwardhan/initialize-repo-skill -g
+
+# only some agents
+npx skills add sohampatwardhan/initialize-repo-skill -g -a claude-code -a codex
+
+# later: pull the latest version
+npx skills update -g
 ```
 
 ### Manual
